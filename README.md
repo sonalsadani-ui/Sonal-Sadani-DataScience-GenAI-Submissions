@@ -4,18 +4,27 @@ This repository contains the assignment notebooks, data analysis and code develo
 
 ## Table of Contents
 
+### Week 2
 - [Assignment 1: Data and Feature Engineering](./Assignment_1/2_01_data_and_feature_engineering_in_pandas_COMPLETED.ipynb)
-- [Week 3: Joining DataFrames](./Week_3/2_02_Joining_DataFrames_COMPLETED.ipynb)
-- [Week 3: Calculated Fields, Indexing and Subsetting](./Week_3/2_03_Calculated_Fields_Indexing_Subsetting_COMPLETED.ipynb)
-- [Week 3: Transforms and Concatenation](./Week_3/2_04_Transforms_and_Concatenation_COMPLETED.ipynb)
-- [Week 3: Exploratory Data Analysis](./Week_3/2_05_Exploratory_Data_Analysis_COMPLETED.ipynb)
+
+### Week 3
+- [Joining DataFrames](./Week_3/2_02_Joining_DataFrames_COMPLETED.ipynb)
+- [Calculated Fields, Indexing and Subsetting](./Week_3/2_03_Calculated_Fields_Indexing_Subsetting_COMPLETED.ipynb)
+- [Transforms and Concatenation](./Week_3/2_04_Transforms_and_Concatenation_COMPLETED.ipynb)
+- [Exploratory Data Analysis](./Week_3/2_05_Exploratory_Data_Analysis_COMPLETED.ipynb)
+
+### Week 4
+- [Linear Regression: Statistics vs Machine Learning](./Week_4/4_01_Linear_Regression_COMPLETED.ipynb)
+- [Logistic Regression](./Week_4/4_02_Logistic_Regression_COMPLETED.ipynb)
+- [Decision Trees (seminar task)](./Week_4/4_01_Decision_Trees_COMPLETED.ipynb)
 
 ## Tools Used
 
 - Python (pandas, NumPy)
+- Matplotlib and Seaborn
+- scikit-learn and statsmodels
 - Google Colab
 - GitHub
-- Matplotlib and Seaborn
 
 ## License
 
