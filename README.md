@@ -22,11 +22,16 @@ This repository contains the assignment notebooks, data analysis and code develo
 - [Random Forest and GBDT](./Week_5/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb)
 - [Modelling Hackathon (seminar)](./Week_5/5_02_Modelling_Hackathon_COMPLETED.ipynb)
 
+### Week 6
+- [Logistic Regression in PyTorch](./Week_6/6_01_Logistic_Regression_PyTorch_COMPLETED.ipynb)
+- [Dense Neural Network (DNN 101)](./Week_6/6_02_DNN_101_COMPLETED.ipynb)
+- [Fundamental Maths for Deep Learning (optional)](./Week_6/6_X_Fundamental_Math_COMPLETED.ipynb)
+
 ## Tools Used
 
 - Python (pandas, NumPy)
 - Matplotlib and Seaborn
-- scikit-learn, statsmodels and XGBoost
+- scikit-learn, statsmodels, XGBoost and PyTorch
 - Google Colab
 - GitHub
 
