@@ -18,11 +18,15 @@ This repository contains the assignment notebooks, data analysis and code develo
 - [Logistic Regression](./Week_4/4_02_Logistic_Regression_COMPLETED.ipynb)
 - [Decision Trees (seminar task)](./Week_4/4_01_Decision_Trees_COMPLETED.ipynb)
 
+### Week 5
+- [Random Forest and GBDT](./Week_5/5_01_Random_Forest_and_GBDT_COMPLETED.ipynb)
+- [Modelling Hackathon (seminar)](./Week_5/5_02_Modelling_Hackathon_COMPLETED.ipynb)
+
 ## Tools Used
 
 - Python (pandas, NumPy)
 - Matplotlib and Seaborn
-- scikit-learn and statsmodels
+- scikit-learn, statsmodels and XGBoost
 - Google Colab
 - GitHub
 
