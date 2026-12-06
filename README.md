@@ -32,14 +32,15 @@ This repository contains the assignment notebooks, data analysis and code develo
 - [Self-Attention Step by Step (optional)](./Week_7/7_X_Self_Attention_COMPLETED.ipynb)
 - [Seminar: Exploratory Data Analysis of Salary Data](./Week_7/7_Seminar_EDA_Salaries.ipynb)
 
-## Tools Used
+### Week 8
+- [Transformers: Backbone and Fine-tuning (seminar)](./Week_8/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb)
 
+## Tools Used
 - Python (pandas, NumPy)
 - Matplotlib and Seaborn
-- scikit-learn, statsmodels, XGBoost, PyTorch and TensorFlow
+- scikit-learn, statsmodels, XGBoost, PyTorch, TensorFlow and Hugging Face Transformers
 - Google Colab
 - GitHub
 
 ## License
-
 This work is released under the MIT License.
