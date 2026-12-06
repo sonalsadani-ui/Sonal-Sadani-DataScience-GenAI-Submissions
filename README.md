@@ -27,11 +27,16 @@ This repository contains the assignment notebooks, data analysis and code develo
 - [Dense Neural Network (DNN 101)](./Week_6/6_02_DNN_101_COMPLETED.ipynb)
 - [Fundamental Maths for Deep Learning (optional)](./Week_6/6_X_Fundamental_Math_COMPLETED.ipynb)
 
+### Week 7
+- [Convolutional Neural Networks](./Week_7/7_01_CNN_COMPLETED.ipynb)
+- [Self-Attention Step by Step (optional)](./Week_7/7_X_Self_Attention_COMPLETED.ipynb)
+- [Seminar: Exploratory Data Analysis of Salary Data](./Week_7/7_Seminar_EDA_Salaries.ipynb)
+
 ## Tools Used
 
 - Python (pandas, NumPy)
 - Matplotlib and Seaborn
-- scikit-learn, statsmodels, XGBoost and PyTorch
+- scikit-learn, statsmodels, XGBoost, PyTorch and TensorFlow
 - Google Colab
 - GitHub
 
