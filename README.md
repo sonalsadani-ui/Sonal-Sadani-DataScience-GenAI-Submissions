@@ -35,11 +35,14 @@ This repository contains the assignment notebooks, data analysis and code develo
 ### Week 8
 - [Transformers: Backbone and Fine-tuning (seminar)](./Week_8/8_01_Transformer_Backbone_and_Finetuning_COMPLETED.ipynb)
 
+### Week 9
+- [Seminar: Building a RAG System with NotebookLM](./Week_9/9_Seminar_RAG_NotebookLM.md)
+
 ## Tools Used
 - Python (pandas, NumPy)
 - Matplotlib and Seaborn
 - scikit-learn, statsmodels, XGBoost, PyTorch, TensorFlow and Hugging Face Transformers
-- Google Colab
+- Google Colab and Google NotebookLM
 - GitHub
 
 ## License
